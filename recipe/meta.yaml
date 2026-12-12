@@ -3,7 +3,7 @@
 
 package:
   name: r-googlepolylines
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4569bc0dfdb88c06fc1d822bbf98beaf3ee555b1e79a81c545ffb265fb9fad8b
 
 build:
-  number: 1
+  number: 2
   # Checking windows to see if it passes. Uncomment the line if it fails.
   # skip: true  # [win]
   rpaths:
